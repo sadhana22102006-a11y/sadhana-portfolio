@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sadhana . J</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --main-color: #3498db; /* default blue */
+      --bg-gradient: linear-gradient(135deg, #e0f7fa, #ffffff);
+      --text-color: #333;
+      --card-bg: rgba(255,255,255,0.9);
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg-gradient);
+      color: var(--text-color);
+      transition: background 0.6s ease, color 0.3s ease;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: var(--main-color);
+      color: white;
+      clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+      transition: background 0.5s;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      animation: fadeDown 1.2s ease;
+    }
+
+    header p {
+      margin: 10px 0 20px;
+      font-size: 1.2em;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--main-color);
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--main-color);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(6px);
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .skills-list, .projects-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 20px;
+    }
+
+    .skills-list div, .projects-list div {
+      padding: 15px;
+      border-radius: 8px;
+      background: var(--main-color);
+      color: white;
+      text-align: center;
+      font-weight: bold;
+      transition: transform 0.3s, background 0.5s;
+    }
+
+    .skills-list div:hover, .projects-list div:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      background: var(--main-color);
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+      transition: background 0.5s;
+    }
+
+    .controls {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .controls button {
+      margin: 5px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      background: white;
+      color: var(--main-color);
+      transition: 0.4s;
+    }
+
+    .controls button:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Portfolio</h1>
+    <p>Hello! I'm <b> SADHANA . J</b>, a passionate learner and future developer 🚀</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="controls">
+      <button id="colorBtn">Change Color</button>
+      <button id="bgBtn">Change Background</button>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am a student of <b>Computer Application</b>, deeply interested in coding, design, and innovative projects. My aim is to use technology creatively to solve real-world problems.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div>HTML</div>
+      <div>CSS</div>
+      <div>JavaScript</div>
+      <div>Python</div>
+      <div>C++</div>
+      <div>UI/UX Design</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-list">
+      <div>Portfolio Website</div>
+      <div>Student Management System</div>
+      <div>Quiz App</div>
+      <div>Weather App</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:student@example.com">sadhana78@gmail.com</a></p>
+      <p>Phone: +91 9876543210</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Student Name | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const colors = ["#3498db", "#e74c3c", "#27ae60", "#9b59b6", "#f39c12"];
+    const bgs = [
+      "linear-gradient(135deg, #e0f7fa, #ffffff)",
+      "linear-gradient(135deg, #fff3e0, #ffe0b2)",
+      "linear-gradient(135deg, #e8f5e9, #a5d6a7)",
+      "linear-gradient(135deg, #ede7f6, #d1c4e9)",
+      "linear-gradient(135deg, #fce4ec, #f8bbd0)"
+    ];
+
+    let colorIndex = 0;
+    let bgIndex = 0;
+
+    document.getElementById("colorBtn").addEventListener("click", () => {
+      colorIndex = (colorIndex + 1) % colors.length;
+      document.documentElement.style.setProperty("--main-color", colors[colorIndex]);
+    });
+
+    document.getElementById("bgBtn").addEventListener("click", () => {
+      bgIndex = (bgIndex + 1) % bgs.length;
+      document.documentElement.style.setProperty("--bg-gradient", bgs[bgIndex]);
+    });
+  </script>
+
+</body>
+</html>
